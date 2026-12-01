@@ -1,4 +1,4 @@
-//HEIRARCHICAL Inheritance
+//HEIRARCHICAL INHERITANCE
 #include<iostream>
 using namespace std;
 //Parent Class
